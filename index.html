@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+
+    <!-- Boxicons CSS -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="portfoliostyles.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">Portfolio.</a>
+        <ul><li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="bars-animation">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+    <section class="home">
+        <div class="home-info">
+            <h1>Diljeeth Lenin</h1>
+            <h2>I'm a 
+                <span style="--i:4;" data-text="Web developer">Web developer</span>
+                <span style="--i:3;" data-text="Programmer">Programmer</span>
+                <span style="--i:2;" data-text="Gamer">Gamer</span>
+                <span style="--i:1;" data-text="Data Analyst">Data Analyst</span>
+            </h2>
+            <p>Final year B.tech Artificial Intelligence and Data Science student, passionate about solving real-world problems using AI-driven solutions
+                and eager to contribute to innovative projects in data and technology.</p>
+
+            <div class="btn-sci">
+                  <a href="Diljeeth CV.pdf" download class="btn">
+                    Download CV
+                </a>
+
+                <div class="sci">
+                    <a href="https://github.com/diljeethlenin" target="_blank">
+                        <i class='bx bxl-github'></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/diljeeth-lenin-?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BVBzPKpcfSWOk2oJC64iXjA%3D%3D" target="_blank">
+                        <i class='bx bxl-linkedin'></i>
+                    </a>
+
+                    <a href="https://instagram.com/diljeethlenin" target="_blank">
+                        <i class='bx bxl-instagram'></i>
+                    </a>
+
+                    <a href="https://discord.com/users/zer0brtches_" target="_blank">
+                        <i class='bx bxl-discord'></i>
+                    </a>
+                </div>
+            </div>
+    
+             
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="diljeeth1.png" alt="Profile Image">
+    </section>
+
+    <!-- ABOUT SECTION -->
+<section class="about" id="about">
+    <div class="section-title">About Me</div>
+    <div class="about-content">
+        <p>
+            I am an AI & Data Science student passionate about Web Development, 
+            Machine Learning, and building modern digital products.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="services" id="services">
+    <div class="section-title">My Services</div>
+
+    <div class="services-container">
+        <div class="service-box">
+            <h3>Web Development</h3>
+            <p>Modern responsive websites using HTML, CSS, JS.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>Data Analysis</h3>
+            <p>Python, Pandas, Visualization & Insights.</p>
+        </div>
+
+        <div class="service-box">
+            <h3>AI / ML Projects</h3>
+            <p>Machine Learning models & real-world AI apps.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO SECTION -->
+<section class="portfolio" id="portfolio">
+    <div class="section-title">Projects</div>
+
+    <div class="portfolio-container">
+        <div class="project-card">AI Chatbot</div>
+        <div class="project-card">E-commerce Website</div>
+        <div class="project-card">Data Dashboard</div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+    <div class="section-title">Contact Me</div>
+
+    <form id="contact-form" class="contact-form">
+    <input type="text" name="user_name" placeholder="Your Name" required>
+    <input type="email" name="user_email" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message"></textarea>
+    <button type="submit" class="btn">Send Message</button>
+</form>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="email.js"></script>
+</body>
+</html>
+
+
+
+
